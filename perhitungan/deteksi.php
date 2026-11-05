@@ -59,14 +59,14 @@ include '../functions.php';
                 </button>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
                     <div class="navbar-nav ms-auto py-0 pe-4">
-                        <a href="../index.php" class="nav-item nav-link active">Home</a>
+                        <a href="../index.php" class="nav-item nav-link">Home</a>
                         <a href="../service.php" class="nav-item nav-link">Cara Pengunaan</a>
                         <a href="../menu.php" class="nav-item nav-link">Tabel Para Meter</a>
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Tentang</a>
                             <div class="dropdown-menu m-0">
-                                <a href="team.php" class="dropdown-item">Pengembang</a>
-                                <a href="../testimonial.php" class="dropdown-item">Testimonial</a>
+                                <a href="../team.php" class="dropdown-item">Pengembang</a>
+                                <a href="../testimonial.php" class="dropdown-item">Tabel Probabilitas</a>
                             </div>
                         </div>
                     </div>
@@ -212,8 +212,6 @@ include '../functions.php';
                     <div class="col-lg-3 col-md-6">
                         <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Kontak</h4>
                         <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Yogyakarta</p>
-                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+62 898 531 9471</p>
-                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>20330035@janabadra.web.id</p>
                         <div class="d-flex pt-2">
                             <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
                             <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>

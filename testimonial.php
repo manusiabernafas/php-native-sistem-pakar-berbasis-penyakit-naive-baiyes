@@ -56,14 +56,14 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
                     <div class="navbar-nav ms-auto py-0 pe-4">
-                        <a href="index.php" class="nav-item nav-link active">Home</a>
+                        <a href="index.php" class="nav-item nav-link">Home</a>
                         <a href="service.php" class="nav-item nav-link">Cara Pengunaan</a>
                         <a href="menu.php" class="nav-item nav-link">Tabel Para Meter</a>
                         <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Tentang</a>
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Tentang</a>
                             <div class="dropdown-menu m-0">
                                 <a href="team.php" class="dropdown-item">Pengembang</a>
-                                <a href="testimonial.php" class="dropdown-item">Tabel Probabilitas</a>
+                                <a href="testimonial.php" class="dropdown-item active">Tabel Probabilitas</a>
                             </div>
                         </div>
                     </div>
@@ -114,6 +114,7 @@
       background-color: #f9f9f9;
     }
   </style>
+            <div class="table-responsive">
             <table>
   <thead>
     <tr>
@@ -445,6 +446,7 @@
     </tr>
   </tbody>
 </table>
+            </div>
 
             </div>
         </div>

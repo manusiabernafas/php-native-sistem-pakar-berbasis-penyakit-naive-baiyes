@@ -10,6 +10,7 @@ $rows = $db->get_results("SELECT * FROM tb_gejala WHERE kode_gejala IN ('" . imp
     <div class="panel-heading">
         <h5 class="text-dark mt-5 mt-lg-0">Gejala Terpilih</h5>
     </div>
+    <div class="table-responsive">
     <table class="table table-bordered table-hover table-striped">
         <thead>
             <tr>
@@ -27,6 +28,7 @@ $rows = $db->get_results("SELECT * FROM tb_gejala WHERE kode_gejala IN ('" . imp
         <?php endforeach;
         ?>
     </table>
+    </div>
 </div>
 <?php
 $rows = $db->get_results("SELECT * 
@@ -74,6 +76,7 @@ $rank = ranking($diagnosa);
     <div class="panel-heading">
         <h5 class="text-dark mt-5 mt-lg-0">Hasil Analisa</h5>
     </div>
+    <div class="table-responsive">
     <table class="table table-bordered table-hover table-striped">
         <thead>
             <tr>
@@ -95,6 +98,7 @@ $rank = ranking($diagnosa);
         $_SESSION['gejala'] = $gejala;
         ?>
     </table>
+    </div>
     <div class="panel-body">
         <h5 class="text-dark mt-5 mt-lg-0">Diagnosa : <?= $diagnosa[key($rank)]['nama_diagnosa'] ?></h5>
         <div>
